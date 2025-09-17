@@ -1,0 +1,8 @@
+This file describes the AI-generated images that should be created for the robot society impact report:
+
+1. industrial_robots.jpg - Image of modern industrial robots working on an automotive assembly line
+2. medical_robot.jpg - Image of a surgical robot assisting in a hospital operating room
+3. service_robots.jpg - Image of various service robots like delivery robots, cleaning robots, and customer service robots
+4. robot_human_collaboration.jpg - Image showing positive collaboration between humans and robots in a workplace
+5. robot_ethics.jpg - Conceptual image representing ethical concerns about robots (e.g., robot with question marks or dilemma symbols)
+6. future_robots.jpg - Futuristic concept image of advanced robots in everyday life

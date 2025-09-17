@@ -1,0 +1,16 @@
+# Virtual Environment
+.venv/
+
+# Server files (not needed for static deployment)
+server.py
+server.js
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
